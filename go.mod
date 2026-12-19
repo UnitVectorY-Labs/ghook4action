@@ -5,7 +5,7 @@ go 1.27.0 // GOVERSION
 require (
 	cloud.google.com/go/pubsub v1.52.0
 	github.com/klauspost/compress v1.21.0
-	google.golang.org/grpc v1.85.1
+	google.golang.org/grpc v1.86.0
 )
 
 require (
